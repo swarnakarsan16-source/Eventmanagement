@@ -1,0 +1,30 @@
+nav{
+    color: white;
+    background-color: black;
+    padding: 15px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+h1,ul,li{
+    display: inline;
+
+
+}
+ul{
+    margin-left: 70%;
+    color: grey;
+    cursor: pointer;
+
+
+}
+li:hover{
+    color: white;
+}
+h1{
+    color: rgb(255, 0, 0);
+}
+a{
+    color: red;
+}

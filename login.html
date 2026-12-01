@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Login</title>
+<link rel="icon" href="logi.jpeg">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #080f23, #182b50, #35145e);
+}
+
+.login-box {
+    width: 380px;
+    padding: 40px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+}
+
+.logo {
+    text-align: center;
+    color: #35dce5;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #c3cee3;
+    margin: 10px 0 30px;
+    font-size: 13px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    color: white;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: #eaf0ff;
+    font-size: 14px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.options a, .signup a {
+    color: #35dce5;
+    text-decoration: none;
+}
+.signup {
+    color: white;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.footer {
+    text-align: center;
+    color: #899ab8;
+    font-size: 11px;
+    margin-top: 25px;
+}
+.one{
+    color: red;
+    margin-left: 105px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="logo">NEXORA</div>
+    <p class="subtitle">EVENT MANAGEMENT SYSTEM</p>
+
+    <h2>Welcome Back!</h2>
+
+    <form>
+
+        <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" id="email"
+            placeholder="Enter your email" required>
+        </div>
+
+        <div class="input-box">
+            <label>Password</label>
+            <input type="password" id="password"
+            placeholder="Enter your password" required>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox"> Remember me
+            </label>
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <a href="file:///C:/Users/cprab/Documents/EVENT/events.html" class="one">LOGIN</a>
+
+    </form>
+
+    <p class="signup">
+        Don't have an account?
+        <a href="signup.html">Sign Up</a>
+    </p>
+
+    <div class="footer">
+        © 2026 NEXORA. All Rights Reserved.
+    </div>
+
+</div>
+
+<script>
+function login(event) {
+    event.preventDefault();
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(email && password) {
+        alert("Login form submitted successfully!");
+    }
+}
+</script>
+
+</body>
+</html>
