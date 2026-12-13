@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Calendar</title>
+    <link rel="icon" href="calendar.jpg">
+</head>
+
+<body>
+    <style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #6c5ce7;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header button {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.day {
+    background-color: #6c5ce7;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+#dates {
+    grid-column: span 7;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.date {
+    min-height: 75px;
+    background-color: #f1f2f6;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.date:hover {
+    background-color: #dcd6f7;
+}
+
+.today {
+    border: 2px solid #6c5ce7;
+}
+
+.event-dot {
+    display: block;
+    background-color: #6c5ce7;
+    color: white;
+    font-size: 11px;
+    padding: 3px;
+    margin-top: 5px;
+    border-radius: 3px;
+    overflow-wrap: anywhere;
+}
+
+.event-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.event-form button {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.event-item {
+    background-color: #eeeaff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.event-item button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+    </style>
+    <div class="container">
+
+        <h1>My Calendar</h1>
+
+        <div class="header">
+            <button onclick="changeMonth(-1)">❮</button>
+            <h2 id="monthYear"></h2>
+            <button onclick="changeMonth(1)">❯</button>
+        </div>
+
+        <div class="calendar">
+
+            <div class="day">Sun</div>
+            <div class="day">Mon</div>
+            <div class="day">Tue</div>
+            <div class="day">Wed</div>
+            <div class="day">Thu</div>
+            <div class="day">Fri</div>
+            <div class="day">Sat</div>
+
+            <div id="dates"></div>
+
+        </div>
+
+        <h2>Add Event</h2>
+
+        <div class="event-form">
+
+            <input type="date" id="eventDate">
+
+            <input type="text" id="eventTitle"
+                   placeholder="Enter event name">
+
+            <input type="time" id="eventTime">
+
+            <textarea id="eventDescription"
+                      placeholder="Enter event details"></textarea>
+
+            <button onclick="addEvent()">Add Event</button>
+
+        </div>
+
+        <h2>My Events</h2>
+
+        <div id="eventList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
