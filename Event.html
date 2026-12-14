@@ -5,7 +5,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Upcoming Events</title>
-    <link rel="stylesheet" href="style.css">
+   <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f8;
+    color: #222;
+}
+
+header {
+    background: #171738;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background: #292957;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.heading {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.heading h1 {
+    font-size: 32px;
+    color: #171738;
+}
+
+.heading p {
+    margin-top: 10px;
+    color: #666;
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 25px 5%;
+}
+
+.event-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+}
+
+.event-card h2 {
+    color: #292957;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.event-card p {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background: #6254d9;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.btn:hover {
+    background: #171738;
+}
+
+footer {
+    background: #171738;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media(max-width: 1000px) {
+    .events-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .events-container {
+        grid-template-columns: 1fr;
+    }
+}
+       </style>
+
 </head>
 
 <body>
