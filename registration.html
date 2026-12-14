@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EVENT HUB</h1>
+    <p>Event Registration</p>
+</header>
+
+<section class="heading">
+    <h1>Register for an Event</h1>
+</section>
+
+<div class="event-card" style="max-width:500px; margin:20px auto;">
+
+    <form action="#" method="get">
+
+        <h2 id="eventName">Selected Event</h2>
+
+        <label>Full Name</label><br><br>
+        <input type="text" name="name" required style="width:100%;padding:12px;"><br><br>
+
+        <label>Email Address</label><br><br>
+        <input type="email" name="email" required style="width:100%;padding:12px;"><br><br>
+
+        <label>College Name</label><br><br>
+        <input type="text" name="college" required style="width:100%;padding:12px;"><br><br>
+
+        <label>Department</label><br><br>
+        <input type="text" name="department" required style="width:100%;padding:12px;"><br><br>
+
+        <label>Phone Number</label><br><br>
+        <input type="tel" name="phone" required style="width:100%;padding:12px;"><br><br>
+
+        <button type="submit" class="btn">Submit Registration</button>
+
+    </form>
+
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const event = params.get("event");
+
+    document.getElementById("eventName").textContent =
+        event ? "Register for: " + event : "Select an Event";
+</script>
+
+</body>
+</html>
